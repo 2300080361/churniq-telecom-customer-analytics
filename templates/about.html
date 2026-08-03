@@ -1,0 +1,208 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <h1 class="fw-bold text-primary mb-4">
+        📊 ChurnIQ
+    </h1>
+
+    <p class="lead text-muted mb-5">
+        A Telecom Customer Analytics Platform built to analyze customer behavior,
+        identify churn patterns, and provide actionable business insights using SQL
+        and interactive dashboards.
+    </p>
+
+    <!-- Project Overview -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+
+            <h3 class="text-primary mb-3">
+                🚀 Project Overview
+            </h3>
+
+            <p class="fs-5">
+                <strong>ChurnIQ</strong> is a Business Intelligence and Customer
+                Analytics Platform developed using
+                <strong>SQL, SQLite, Flask, Pandas, Bootstrap,</strong> and
+                <strong>Chart.js</strong>.
+            </p>
+
+            <p class="fs-5">
+                The platform transforms raw telecom customer data into meaningful
+                business insights through interactive dashboards, advanced SQL
+                analytics, and real-time visualizations, enabling organizations to
+                understand customer behavior and reduce churn.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Problem Statement -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+
+            <h3 class="text-danger mb-3">
+                🎯 Problem Statement
+            </h3>
+
+            <p class="fs-5">
+                Customer churn is one of the biggest challenges faced by telecom
+                companies. Losing existing customers directly impacts revenue,
+                acquisition costs, and long-term profitability.
+            </p>
+
+            <p class="fs-5">
+                ChurnIQ helps organizations identify customer trends, analyze
+                contracts, billing behavior, payment preferences, and service usage
+                to support better customer retention strategies.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Dataset -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+
+            <h3 class="text-success mb-3">
+                📂 Dataset
+            </h3>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Dataset</th>
+                    <td>IBM Telco Customer Churn Dataset</td>
+                </tr>
+
+                <tr>
+                    <th>Total Customers</th>
+                    <td>7,032</td>
+                </tr>
+
+                <tr>
+                    <th>Original Features</th>
+                    <td>21</td>
+                </tr>
+
+                <tr>
+                    <th>Database Design</th>
+                    <td>Normalized into 5 Relational Tables</td>
+                </tr>
+
+            </table>
+
+        </div>
+    </div>
+
+    <!-- Tech Stack -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+
+            <h3 class="text-warning mb-3">
+                🛠 Technology Stack
+            </h3>
+
+            <div class="row">
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-primary p-3 w-100">Python</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-success p-3 w-100">SQL</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-dark p-3 w-100">SQLite</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-danger p-3 w-100">Flask</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-info p-3 w-100">Bootstrap 5</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-secondary p-3 w-100">Chart.js</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-warning text-dark p-3 w-100">HTML/CSS</span>
+                </div>
+
+                <div class="col-md-3 mb-2">
+                    <span class="badge bg-primary p-3 w-100">Pandas</span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Database Design -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+
+            <h3 class="text-info mb-3">
+                🗄 Database Design
+            </h3>
+
+<pre class="bg-light p-4 rounded fs-5">
+customers
+   │
+   ├── subscriptions
+   ├── billing
+   ├── services
+   └── churn
+</pre>
+
+        </div>
+    </div>
+
+    <!-- SQL Concepts -->
+    <div class="card shadow-sm mb-5">
+        <div class="card-body">
+
+            <h3 class="text-primary mb-3">
+                💻 SQL Concepts Used
+            </h3>
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    ✅ JOIN
+                </div>
+
+                <div class="col-md-4">
+                    ✅ GROUP BY
+                </div>
+
+                <div class="col-md-4">
+                    ✅ Aggregate Functions
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    ✅ Window Functions
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    ✅ Common Table Expressions (CTEs)
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    ✅ Views & Indexes
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

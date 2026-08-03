@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+Customer Churn Analytics Dashboard
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h6>Total Customers</h6>
+
+<div class="kpi">
+
+{{total_customers}}
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h6>Total Revenue</h6>
+
+<div class="kpi">
+
+${{revenue}}
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h6>Average Bill</h6>
+
+<div class="kpi">
+
+${{avg_bill}}
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card">
+
+<div class="card-body">
+
+<h6>Churn Rate</h6>
+
+<div class="kpi">
+
+{{churn_rate}}%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="row mt-4">
+
+<div class="col-lg-6">
+
+<div class="card chart-card">
+
+<canvas id="contractChart"></canvas>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="card chart-card">
+
+<canvas id="paymentChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+{% endblock %}

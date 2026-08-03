@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+💻 SQL Explorer
+
+</h2>
+
+<form method="POST">
+
+<div class="row">
+
+<div class="col-md-8">
+
+<select
+name="query"
+class="form-select">
+
+{% for query in queries %}
+
+<option
+
+{% if query==selected_query %}
+
+selected
+
+{% endif %}
+
+>
+
+{{query}}
+
+</option>
+
+{% endfor %}
+
+</select>
+
+</div>
+
+<div class="col-md-4">
+
+<button
+class="btn btn-primary w-100">
+
+Execute Query
+
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+<br>
+
+{% if result_table %}
+
+<div class="card">
+
+<div class="card-header bg-dark text-white">
+
+Results
+
+</div>
+
+<div class="card-body">
+
+{{result_table|safe}}
+
+</div>
+
+</div>
+
+{% endif %}
+
+{% endblock %}

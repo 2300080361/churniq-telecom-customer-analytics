@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <h2 class="mb-4">
+        📈 Analytics Dashboard
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-lg-6">
+
+            <div class="card chart-card">
+
+                <div class="card-body">
+
+                    <h5 class="card-title mb-4">
+                        Revenue by Payment Method
+                    </h5>
+
+                    <canvas id="paymentChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <div class="card chart-card">
+
+                <div class="card-body">
+
+                    <h5 class="card-title mb-4">
+                        Churn by Contract
+                    </h5>
+
+                    <canvas id="contractChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script>
+    const paymentLabels = {{ payment_labels | tojson | safe }};
+    const paymentValues = {{ payment_values | tojson | safe }};
+
+    const contractLabels = {{ contract_labels | tojson | safe }};
+    const contractValues = {{ contract_values | tojson | safe }};
+
+    console.log("Payment Labels:", paymentLabels);
+    console.log("Payment Values:", paymentValues);
+
+    console.log("Contract Labels:", contractLabels);
+    console.log("Contract Values:", contractValues);
+</script>
+
+<script src="{{ url_for('static', filename='js/analytics.js') }}"></script>
+
+{% endblock %}

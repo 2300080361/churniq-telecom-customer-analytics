@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+👥 Customers
+
+</h2>
+
+<input
+class="form-control mb-4"
+type="text"
+id="searchInput"
+placeholder="Search Customer...">
+
+<div class="table-responsive">
+
+<table class="table table-hover table-striped">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Customer ID</th>
+
+<th>Gender</th>
+
+<th>Contract</th>
+
+<th>Monthly Charge</th>
+
+<th>Churn</th>
+
+</tr>
+
+</thead>
+
+<tbody id="customerTable">
+
+{% for customer in customers %}
+
+<tr>
+
+<td>{{customer.customer_id}}</td>
+
+<td>{{customer.gender}}</td>
+
+<td>{{customer.contract}}</td>
+
+<td>${{customer.monthly_charges}}</td>
+
+<td>
+
+{% if customer.churn_status=="Yes" %}
+
+<span class="badge bg-danger">
+
+Yes
+
+</span>
+
+{% else %}
+
+<span class="badge bg-success">
+
+No
+
+</span>
+
+{% endif %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+
+<script>
+
+const searchInput=document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup",function(){
+
+let filter=this.value.toLowerCase();
+
+let rows=document.querySelectorAll("#customerTable tr");
+
+rows.forEach(row=>{
+
+let text=row.innerText.toLowerCase();
+
+row.style.display=text.includes(filter)?"":"none";
+
+});
+
+});
+
+</script>
+
+{% endblock %}
